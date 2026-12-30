@@ -4,3 +4,8 @@ analyzer:
   exclude:
     - build/**
     - android/**
+<<<<<<< HEAD
+=======
+    - web/**
+    - windows/**
+>>>>>>> 56f6b6b841fd05e498f2df7d9505ddd01a9b9c96

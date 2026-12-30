@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
         android:label="proyek_flutter"
+=======
+        android:label="projek_flutter"
+>>>>>>> 56f6b6b841fd05e498f2df7d9505ddd01a9b9c96
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

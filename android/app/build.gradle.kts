@@ -5,7 +5,11 @@ plugins {
 }
 
 android {
+<<<<<<< HEAD
     namespace = "com.example.proyek_flutter"
+=======
+    namespace = "com.example.projek_flutter"
+>>>>>>> 56f6b6b841fd05e498f2df7d9505ddd01a9b9c96
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -16,7 +20,11 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+<<<<<<< HEAD
         applicationId = "com.example.proyek_flutter"
+=======
+        applicationId = "com.example.projek_flutter"
+>>>>>>> 56f6b6b841fd05e498f2df7d9505ddd01a9b9c96
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

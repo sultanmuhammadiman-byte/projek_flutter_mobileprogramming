@@ -1,5 +1,10 @@
+<<<<<<< HEAD
 name: proyek_flutter
 description: "A new Flutter project."
+=======
+name: projek_flutter
+description: "Pemesanan makanan di KA Kertajaya."
+>>>>>>> 56f6b6b841fd05e498f2df7d9505ddd01a9b9c96
 publish_to: 'none'
 version: 0.1.0+1
 

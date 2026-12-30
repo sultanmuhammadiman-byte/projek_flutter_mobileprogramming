@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+<<<<<<< HEAD
 import 'data.dart';
 import 'pesanan.dart';
 
@@ -71,3 +72,32 @@ class DetailPage extends StatelessWidget {
         ]),
       );
 }
+=======
+
+void main() => runApp(const MyApp());
+
+class HomePage extends StatelessWidget {
+  const HomePage({super.key});
+
+  @override
+  Widget build(BuildContext context) => const Scaffold(
+        body: Center(child: Text('Kertajaya Food')),
+      );
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) => MaterialApp(
+        debugShowCheckedModeBanner: false,
+        title: 'Pemesanan Makanan KA Kertajaya',
+        theme: ThemeData(
+          colorSchemeSeed: const Color(0xFFE8650A),
+          inputDecorationTheme:
+              const InputDecorationTheme(border: OutlineInputBorder()),
+        ),
+        home: const HomePage(),
+      );
+}
+>>>>>>> 56f6b6b841fd05e498f2df7d9505ddd01a9b9c96
